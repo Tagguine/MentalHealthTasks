@@ -1,0 +1,45 @@
+## Build results
+bin/
+obj/
+out/
+
+## User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+## Logs
+*.log
+
+## Visual Studio
+.vscode/
+.vs/
+
+## Dotnet CLI
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+## Backup & temporary files
+*.tmp
+*.bak
+*.swp
+
+## NuGet
+*.nupkg
+# NuGet packages folder - use only if packages are restored via NuGet
+packages/
+# Uncomment if using the newer 'dotnet restore' (uses global cache instead)
+# !packages/build/
+
+## Rider
+.idea/
+
+## Others
+*.dbmdl
+*.DS_Store
+Thumbs.db

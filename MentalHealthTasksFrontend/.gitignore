@@ -1,0 +1,16 @@
+# Node modules
+node_modules/
+
+# Build output
+/dist
+/out-tsc
+/tmp
+/bazel-out
+
+# IDEs
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db

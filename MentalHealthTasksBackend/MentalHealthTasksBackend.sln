@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MentalHealthTasksBackend", "MentalHealthTasksBackend.csproj", "{B59FA9E0-5C68-4BB9-AB46-879C45C7DAD1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B59FA9E0-5C68-4BB9-AB46-879C45C7DAD1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B59FA9E0-5C68-4BB9-AB46-879C45C7DAD1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B59FA9E0-5C68-4BB9-AB46-879C45C7DAD1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B59FA9E0-5C68-4BB9-AB46-879C45C7DAD1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {709F8E54-1B18-4657-B6D9-49CDAEE7E4EF}
+	EndGlobalSection
+EndGlobal
